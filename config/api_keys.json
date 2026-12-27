@@ -1,0 +1,38 @@
+{
+    "gemini_api_key": "AQ.Ab8RN6KHIHoEy4pPV3F6Wwry5Kb64WK79ga0WLseWsWjz-rc4Q",
+    "os_system": "windows",
+    "morning_brief_enabled": false,
+    "hud_style": "face",
+    "assistant_name": "CAALF",
+    "user_name": "Boss",
+    "ui_color": "#ff0a00",
+    "plugins_enabled": {
+        "document_review": true,
+        "excel_writer": true,
+        "quiz": true,
+        "hud_video": true
+    },
+    "push_to_talk_enabled": false,
+    "wake_word_enabled": false,
+    "input_device": "",
+    "output_device": "",
+    "plugin_config": {
+        "termux_ssh_control": {
+            "host": "10.163.40.99",
+            "port": "8022",
+            "user": "u0_a221",
+            "identity_key": "",
+            "password": "10901"
+        },
+        "aircraft_report": {
+            "location": "BATHINDA",
+            "radius_km": "25",
+            "alert_m": "5000",
+            "interval": "60",
+            "max_alt_m": "any",
+            "units": "metric",
+            "radar": true
+        }
+    },
+    "camera_index": 0
+}

@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($env:QT_QPA_PLATFORM=\"offscreen\"; & \"F:\\\\Mark-LV-main\\\\Mark-LV-main\\\\.venv\\\\Scripts\\\\python.exe\" tmp_probe_long.py)",
+      "PowerShell($venv = \".venv\\\\Scripts\\\\python.exe\"; & $venv -c \"import py_compile; py_compile.compile\\('plugins/music_player.py', doraise=True\\); py_compile.compile\\('ui.py', doraise=True\\); print\\('OK'\\)\")",
+      "PowerShell(python --version)",
+      "PowerShell(pip --version)",
+      "PowerShell(pip install \"C:\\\\Users\\\\arjun\\\\Downloads\\\\pandas_ta-0.4.71b0-py3-none-any.whl\")",
+      "PowerShell(Get-Content C:\\\\Users\\\\arjun\\\\.claude\\\\projects\\\\F--Mark-LV-main-Mark-LV-main\\\\ad8d3e1d-c880-4d4c-8442-b98c2bf037a8.jsonl -TotalCount 400 | Select-String -Pattern \"figma\" -AllMatches | ForEach-Object { $_.Matches.Value } | Out-File C:\\\\Users\\\\arjun\\\\tmp_figma_hits.txt -Encoding utf8; \"done\")",
+      "PowerShell(Get-ChildItem -Path C:\\\\Users\\\\arjun\\\\.claude -Recurse -File -ErrorAction SilentlyContinue | Where-Object { $_.FullName -notmatch 'projects' } | Select-Object -First 80 FullName, Length)",
+      "PowerShell(Select-String -Path C:\\\\Users\\\\arjun\\\\.claude\\\\plugins\\\\plugin-directory-cache-v2.json -Pattern 'figma' -SimpleMatch -AllMatches | ForEach-Object { $_.Matches.Value } | Sort-Object -Unique | Select-Object -First 30)",
+      "PowerShell(Get-Content C:\\\\Users\\\\arjun\\\\.claude\\\\projects\\\\F--Mark-LV-main-Mark-LV-main\\\\ad8d3e1d-c880-4d4c-8442-b98c2bf037a8.jsonl | Select-String -Pattern '\"name\":\"\\(mcp__|TaskCreate|mcp__plugin|__native\\)' -AllMatches | ForEach-Object { $_.Matches.Value } | Select-Object -Unique -First 60)",
+      "PowerShell(Get-ChildItem -Recurse -File -Path C:\\\\Users\\\\arjun\\\\.claude\\\\projects\\\\F--Mark-LV-main-Mark-LV-main -ErrorAction SilentlyContinue | Where-Object { $_.Name -match 'plugin|figma|mcp' } | Select-Object FullName, Length | Select-Object -First 40)",
+      "PowerShell(Select-String -Path C:\\\\Users\\\\arjun\\\\.claude\\\\projects\\\\F--Mark-LV-main-Mark-LV-main\\\\ad8d3e1d-c880-4d4c-8442-b98c2bf037a8.jsonl -Pattern '1ADOpJtMJqkb1fNGArWCSP' -AllMatches | ForEach-Object { $m = $_.Matches; foreach \\($x in $m\\) { $x.Value } } | Select-Object -Unique -First 20)",
+      "PowerShell(Get-ChildItem -Recurse -File -Path C:\\\\Users\\\\arjun\\\\.claude\\\\projects\\\\F--Mark-LV-main-Mark-LV-main -ErrorAction SilentlyContinue | Where-Object { $_.FullName -notmatch '\\\\.jsonl$|tool-results' -and $_.Name -ne 'custom-title.json' } | Select-Object FullName, Length | Select-Object -First 60)"
+    ]
+  }
+}
